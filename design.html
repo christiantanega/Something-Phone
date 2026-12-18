@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Meet Something Phone, a titanium smartphone concept with a programmable light ring. Explore the design, compare specs and build yours.">
+  <title>Design · Something Phone</title>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="phone.js" defer blocking="render"></script>
+</head>
+<body>
+  <main>
+    <section id="design" class="chapter">
+      <div class="wrap split">
+        <div class="demo">
+          <svg class="device" viewBox="0 0 550 1040" aria-hidden="true"><use href="#phone"/></svg>
+        </div>
+        <div class="copy">
+          <h1>Face down.<br>Still in the loop<span>.</span></h1>
+          <p>Three light strips sit flush with the titanium back. Give each alert a different rhythm and see what’s happening without turning your phone over.</p>
+          <div class="signals" role="group" aria-label="Try a light pattern">
+            <button aria-pressed="true" data-pattern="call">Call</button>
+            <button aria-pressed="false" data-pattern="message">Message</button>
+            <button aria-pressed="false" data-pattern="timer">Timer</button>
+          </div>
+          <p class="caption" aria-live="polite">Two long pulses for an incoming call.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

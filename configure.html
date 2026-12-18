@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Meet Something Phone, a titanium smartphone concept with a programmable light ring. Explore the design, compare specs and build yours.">
+  <title>Configure · Something Phone</title>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="phone.js" defer blocking="render"></script>
+</head>
+<body>
+  <main>
+    <section id="configure" class="chapter">
+      <div class="wrap split">
+        <svg class="device full" viewBox="0 0 550 1040" role="img" aria-label="Full rear view of your Something Phone"><use href="#phone"/></svg>
+        <div class="copy">
+          <h1>Build yours<span>.</span></h1>
+          <h3>Finish</h3>
+          <div class="finishes" role="group" aria-label="Choose finish">
+            <button data-tone="orange" aria-label="Titanium Orange" aria-pressed="true"></button>
+            <button data-tone="silver" aria-label="Frost Silver" aria-pressed="false"></button>
+            <button data-tone="black" aria-label="Carbon Black" aria-pressed="false"></button>
+            <span class="finish-name">Titanium Orange</span>
+          </div>
+          <h3>Storage</h3>
+          <div class="storage" role="group" aria-label="Choose storage">
+            <button aria-pressed="true" data-price="799">256 GB</button>
+            <button aria-pressed="false" data-price="899">512 GB</button>
+          </div>
+          <output><strong>$799</strong><span>Titanium Orange · 256 GB</span></output>
+          <small>Concept only. Specifications and pricing are illustrative.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

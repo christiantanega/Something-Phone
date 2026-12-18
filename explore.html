@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Meet Something Phone, a titanium smartphone concept with a programmable light ring. Explore the design, compare specs and build yours.">
+  <title>3D view · Something Phone</title>
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="phone.js" defer blocking="render"></script>
+  <script src="viewer.js" defer></script>
+</head>
+<body>
+  <main>
+    <section id="explore" class="chapter">
+      <div class="wrap split">
+        <div class="viewer-info">
+          <h1>Every angle<span>.</span></h1>
+          <p id="rotate-help">Drag to turn the phone or use the arrow keys.</p>
+          <div class="views" role="group" aria-label="Phone angle">
+            <button data-yaw="0" aria-pressed="false">Back</button>
+            <button data-yaw="90" aria-pressed="false">Side</button>
+            <button data-yaw="180" aria-pressed="false">Front</button>
+            <button data-yaw="28" aria-label="Reset view" aria-pressed="true">
+              <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v6h6M3 9a9 9 0 1 1 0 6"/></svg>
+            </button>
+          </div>
+          <div class="finishes" role="group" aria-label="3D model finish">
+            <button data-tone="orange" aria-label="Titanium Orange" aria-pressed="true"></button>
+            <button data-tone="silver" aria-label="Frost Silver" aria-pressed="false"></button>
+            <button data-tone="black" aria-label="Carbon Black" aria-pressed="false"></button>
+            <span class="finish-name">Titanium Orange</span>
+          </div>
+        </div>
+        <div class="viewer" tabindex="0" role="group" aria-label="Interactive 3D Something Phone" aria-describedby="rotate-help">
+          <div class="handset" aria-hidden="true">
+            <svg class="device rear" viewBox="55 16 480 980"><use href="#phone" width="550" height="1040"/></svg>
+            <svg class="screen" viewBox="0 0 240 490">
+              <defs>
+                <clipPath id="glass"><rect width="240" height="490" rx="25"/></clipPath>
+                <linearGradient id="ember" x2=".7" y2="1">
+                  <stop stop-color="#180503"/><stop offset=".42" stop-color="#811400"/>
+                  <stop offset=".8" stop-color="#ff5400"/><stop offset="1" stop-color="#ffbc86"/>
+                </linearGradient>
+                <radialGradient id="eclipse" cx=".62" cy=".36" r=".65">
+                  <stop offset=".54" stop-color="#050505"/><stop offset=".88" stop-color="#2c0701"/>
+                  <stop offset=".98" stop-color="#ff4900"/><stop offset="1" stop-color="#ffb476"/>
+                </radialGradient>
+              </defs>
+              <g clip-path="url(#glass)">
+                <rect width="240" height="490" fill="url(#ember)"/>
+                <ellipse cx="150" cy="98" rx="169" ry="249" transform="rotate(31 150 98)" fill="url(#eclipse)"/>
+                <ellipse cx="145" cy="502" rx="138" ry="248" transform="rotate(40 145 502)" fill="url(#eclipse)"/>
+              </g>
+              <circle cx="120" cy="13" r="5" fill="#040404" stroke="#222"/>
+              <text x="120" y="114" text-anchor="middle" fill="#fff" font-size="64" font-weight="600" letter-spacing="-3">09:41</text>
+              <path d="M86 476h68" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <svg class="lens" viewBox="105 51 136 136"><use href="#phone" width="550" height="1040"/></svg>
+            <svg class="lens second" viewBox="105 199 136 136"><use href="#phone" width="550" height="1040"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
